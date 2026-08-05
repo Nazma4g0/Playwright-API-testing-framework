@@ -1,2 +1,0 @@
-{ name: 'update name', email: 'updatedemail@example.com', id: 1 }
-Status Code: 200
