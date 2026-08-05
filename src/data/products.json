@@ -1,0 +1,19 @@
+{
+    "validSearch": {
+        "search_product": "top"
+    },
+    "validSearch2": {
+        "search_product": "tshirt"
+    },
+    "validSearch3": {
+        "search_product": "jean"
+    },
+    "invalidSearch": {
+        "search_product": "xyz123"
+    },
+    "emptySearch": {},
+    "expectedMessages": {
+        "methodNotAllowed": "This request method is not supported.",
+        "missingSearchParameter": "Bad request, search_product parameter is missing in POST request."
+    }
+}

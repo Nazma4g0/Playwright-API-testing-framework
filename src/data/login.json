@@ -1,0 +1,22 @@
+{
+    "validUser": { 
+    "email": "demo@gmail.com", 
+    "password": "demo123" 
+    }, 
+
+    "invalidUser": { 
+        "email": "invalid@gmail.com", 
+        "password": "wrong123" 
+        }, 
+        
+        "passwordOnly": { 
+            "password": "demo123" 
+            }, 
+            
+            "expectedMessages": { 
+                "userExists": "User exists!", 
+                "userNotFound": "User not found!", 
+                "missingParameter": "Bad request, email or password parameter is missing in POST request.", 
+                "methodNotAllowed": "This request method is not supported." 
+            }
+        }
